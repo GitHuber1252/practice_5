@@ -10,7 +10,7 @@ class Autoshop:
         :param years_of_releaes: Отчество (массив)
         :param car_name: Наименование автомобиля (строка)
         :param car_model: Модель авто (строка)
-        :param year: Года выпуска (массив)
+        :param amount_of_km: Пробег (массив)
         """
         self.costs = costs
         self.amount_of_km= amount_of_km
@@ -20,17 +20,14 @@ class Autoshop:
     
    
     
-    
 
-# Пример использования
 if __name__ == "__main__":
     
-    first_name="",
-    last_name="Doe",
-    patronymic="Michael",
-    money_balance=50000.50,
+    costs = [1200000, 2000000]
+    years_of_releases = [2022, 2023, 2024, 2025, 2026]
+
     car_name="Lada",
     car_model="Vesta",
-    year=2020
+    amount_of_km = [100, 1000, 200000]
     
 print(Autoshop)
