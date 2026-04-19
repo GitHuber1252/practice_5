@@ -1,9 +1,9 @@
 import random
 
-class Buyer:
+class Customer:
     """Класс, представляющий покупателя автомобиля."""
     
-    def __init__(self, first_name, last_name, patronymic, money_balance, car_name, car_model, year):
+    def __init__(self, first_name, last_name, patronymic, money_balance, car_name, car_model, year, mileage, car_price):
         """
         Инициализация объекта покупателя.
         
@@ -23,6 +23,8 @@ class Buyer:
         self.car_name = car_name
         self.car_model = car_model
         self.year = year
+        self.mileage = mileage
+        self.car_price = car_price
     
     def __str__(self):
         """Строковое представление объекта покупателя."""
@@ -49,4 +51,4 @@ if __name__ == "__main__":
     car_model="Camry",
     year=2020
     
-print(Buyer)
+print(Customer)
